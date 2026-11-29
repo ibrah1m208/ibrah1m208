@@ -29,16 +29,18 @@ As a student, most of my time is spent on working on projects. When I'm not ~~La
 - [**Multiplayer Tic-Tac-Toe**](https://github.com/ibrah1m208/project-isstards-Public) - an online game with face-recognition authentication and algorithmic player rankings
 - [**Gesture Lock**](https://github.com/ibrah1m208/Spatiotemporal-Gesture-System) - a smart lock you unlock by moving it in a hidden pattern, like a geometric signature
 - [**RegExpert**](https://github.com/ibrah1m208/iGex) - a Regular Expression implementation in python
-- [**IRISH**](https://github.com/ibrah1m208/irish)  - My own version of a shell (with MLFQ scheduling) from scratch
+- [**IRISH**](https://github.com/ibrah1m208/irish)  - My own version of a shell from scratch
+- [**iV6**](https://github.com/ibrah1m208/iV6) - modified [mit-pdos xv6](https://github.com/mit-pdos/xv6-public) and implemented my own syscalls (CoW, user alarms, symlinks) and custom Job schedulers (MLFQ, Round Robin and FCFS)
 
 ### What I'm working on
-- [**Smart Bricks**](https://github.com/harryaadith/Q-idk-/tree/master) *(in progress)* - small connected devices that sense each other and react automatically
+- [**Smart Surgical Tray**](https://github.com/harryaadith/Q-idk-/tree/master) *(in progress)* - small connected devices that sense each other and react automatically
+- [**Job Scheduler**](https://code.iiit.ac.in/osn/m26-cp-operating-table) *(in progress - Need access to view project)* - A Job scheduler over multiple computers connected to the same network
 
 **My Tech Stack** - 
 Python, C/C++, JavaScript, MongoDB/SQLite
 
 **My Other Skills** - 
-Embedded Systems, QGIS ⚬ Google Earth Engine, abstract mathematics.
+Systems Programming in C, Embedded Systems, QGIS ⚬ Google Earth Engine, Abstract Mathematics.
 
 ## More coming soon...
 <!--
